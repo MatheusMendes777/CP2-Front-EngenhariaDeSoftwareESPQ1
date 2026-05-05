@@ -16,3 +16,32 @@ Nome: Matheus Sato Oliveira do Prado RM569392
 
 GIT PAGES
 https://matheusmendes777.github.io/CP2-Front-EngenhariaDeSoftwareESPQ1/
+
+Efeitos Visuais Check-Point 02
+
+
+
+hover → usado em links, botões e imagens para interações visuais
+focus → aplicado nos campos do formulário para melhor usabilidade
+nth-child → utilizado para estilizar linhas da tabela de produtos
+
+
+first-letter → estilização da primeira letra dos parágrafos
+after → criação de elementos decorativos em títulos
+
+
+
+@keyframes fadein` → animação de entrada suave aplicada nas seções do site
+
+
+
+Aplicadas em botões e links para suavizar mudanças de cor, escala e interação
+
+
+scale → efeito de zoom em imagens e botões
+rotate → leve rotação em imagens ao interagir
+
+
+
+Criação do arquivo efeitos.css para separar os estilos avançados
+Importação do arquivo no projeto para manter organização e modularização do código
