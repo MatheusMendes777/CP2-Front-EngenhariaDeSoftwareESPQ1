@@ -1,0 +1,80 @@
+/* Hover nos links */
+nav a:hover {
+    color: #ffd700;
+    transform: scale(1.1);
+}
+
+/* Focus no formulário */
+input:focus, textarea:focus {
+    outline: none;
+    border: 2px solid #5a0f0f;
+    background-color: #fff5f5;
+}
+
+/* Zebra na tabela */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+
+/* Primeira letra estilizada */
+p::first-letter {
+    font-size: 2em;
+    color: #5a0f0f;
+    font-weight: bold;
+}
+
+/* Linha decorativa nos títulos */
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #5a0f0f;
+    margin-top: 5px;
+}
+
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Aplicando animação */
+section {
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+
+
+
+button, .btn-voltar {
+    transition: all 0.3s ease;
+}
+
+button:hover, .btn-voltar:hover {
+    background-color: #8b1a1a;
+    transform: scale(1.05);
+}
+
+
+
+
+
+/* Zoom na imagem */
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Rotação leve */
+img:active {
+    transform: rotate(2deg);
+}
